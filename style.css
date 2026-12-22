@@ -1,0 +1,32 @@
+:root{--bg:#0d0b08;--ink:#f4ead7;--red:#c8352b;--gold:#d9a441;--muted:#b8a888}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 6vw;position:sticky;top:0;background:rgba(13,11,8,.92);backdrop-filter:blur(4px);z-index:9}
+.brand{font-size:1.25rem;letter-spacing:.18em;font-weight:700}
+.brand span{color:var(--gold)}
+.nav nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.95rem}
+.nav nav a:hover{color:var(--gold)}
+.hero{padding:11vh 6vw 9vh;max-width:1000px}
+.kicker{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.8rem}
+.hero h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.08;margin:.4em 0 .35em}
+.hero em{color:var(--gold);font-style:normal;border-bottom:4px solid var(--red)}
+.sub{max-width:640px;color:var(--muted);font-size:1.15rem}
+.cta{margin-top:2rem;display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:14px 26px;border-radius:999px;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:.95rem;letter-spacing:.04em}
+.btn.primary{background:var(--red);color:#fff}
+.btn.primary:hover{background:#a92b23}
+.btn.ghost{border:1px solid var(--muted);color:var(--ink)}
+.note{margin-top:14px;color:var(--muted);font-size:.85rem;font-style:italic}
+.card{padding:9vh 6vw;border-top:1px solid #2a241b;max-width:1000px;margin:0 auto}
+.card h2{font-size:clamp(1.6rem,3.4vw,2.4rem);margin-bottom:.6em;color:var(--gold)}
+.card p{color:var(--ink);max-width:680px}
+.steps{margin-top:1.4em;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;padding:14px 0;border-bottom:1px dashed #2a241b;color:var(--muted)}
+.steps li::before{content:counter(s,decimal-leading-zero) " ";color:var(--red);font-weight:700;font-family:Arial,sans-serif}
+.steps strong{color:var(--ink)}
+.pill{display:inline-block;margin-top:1em;padding:6px 16px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-family:Arial,sans-serif;font-size:.85rem;letter-spacing:.08em}
+.cities{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:1.4em}
+.cities h3{color:var(--red);font-size:1.1rem;margin-bottom:.3em}
+.cities p{color:var(--muted);font-size:.95rem}
+.foot{padding:7vh 6vw 10vh;border-top:1px solid #2a241b}
+.foot p{color:var(--muted);font-size:.9rem;margin-top:.6em;max-width:640px}
