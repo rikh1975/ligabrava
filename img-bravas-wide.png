@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>SignatureDoesNotMatch</Code><Message>Access denied.</Message><Details>The request signature we calculated does not match the signature you provided. Check your Google secret key and signing method.</Details><StringToSign>GOOG4-RSA-SHA256
+20261222T111615Z
+20261222/auto/storage/goog4_request
+ad35b8c206ef5621689b3e2042c6809ebb856fba8557471ffd5c93b4de0203cc</StringToSign><CanonicalRequest>GET
+/wajo-ai-agentnet-uploads-nam4/users/f5854a32-7e5f-455c-80eb-09bab5c6028a/sessions/f1385043-2657-43ad-8e87-5fc90053a824/780e6053-dd85-4f58-9f75-298f5ed8377d/panor-mica-cinematogr-fica-de-las-cartas-bravas-de-la-baraja-espa-ola-de-truco-a.png
+X-Goog-Algorithm=GOOG4-RSA-SHA256&amp;X-Goog-Credential=agentnet-runtime%40wajo-ai.iam.gserviceaccount.com%2F20261222%2Fauto%2Fstorage%2Fgoog4_request&amp;X-Goog-Date=20261222T111615Z&amp;X-Goog-Expires=86399&amp;X-Goog-SignedHeaders=host&amp;response-content-type=image%2Fpng
+host:storage.googleapis.com
+
+host
+UNSIGNED-PAYLOAD</CanonicalRequest></Error>

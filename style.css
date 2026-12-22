@@ -30,3 +30,7 @@ body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman'
 .cities p{color:var(--muted);font-size:.95rem}
 .foot{padding:7vh 6vw 10vh;border-top:1px solid #2a241b}
 .foot p{color:var(--muted);font-size:.9rem;margin-top:.6em;max-width:640px}
+
+.deck{padding:4vh 6vw 0;max-width:1000px;margin:0 auto;text-align:center}
+.deck img{width:100%;max-width:560px;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.55)}
+.deck figcaption{margin-top:12px;color:var(--muted);font-size:.9rem;font-style:italic}
